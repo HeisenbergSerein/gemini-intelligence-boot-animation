@@ -1,4 +1,4 @@
-# Pixel 11 开机动画（HyperOS 主题版）
+# Gemini Intelligence 开机动画（HyperOS 主题版）
 
 1080×2400、60fps、420 帧。素材为 Pixel 原厂提取，离线解包着色，等比适配后左右边缘延展，无黑边、不裁切、不拉伸。包内零脚本。
 
